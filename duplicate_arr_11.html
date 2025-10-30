@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let arr = [34, 34, 56, 56, 76, 33, 67, 44, 67, 34, 56];
+        let newArr = [];
+        console.log("Before array:", arr);
+        
+        for (let i = 0; i < arr.length; i++) {
+            if (!newArr.includes(arr[i])) {
+                newArr.push(arr[i])
+            }
+        }
+        console.log("After array:", newArr);
+        
+
+    </script>
+</body>
+
+</html>

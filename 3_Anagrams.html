@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const str1 = "listen";
+        const str2 = "silent";
+        let arr_str1 = str1.split("") // converting into arrays
+        let arr_str2 = str2.split("")
+        arr_str1.sort();
+        arr_str2.sort();
+        // console.log(arr_str1, arr_str2)
+        let isTrue = true
+        for(let i=0; i<arr_str1.length; i++){
+            if (arr_str1[i] === arr_str2[i]){   // comparing each letters of arr1 and arr2
+                isTrue = true
+            } else{
+                isTrue = false
+            }
+        }
+        if(isTrue){
+            console.log("strings are Anagrams");
+            
+        }else{
+            console.log("string are not Anagrams");
+            
+        }
+      
+        
+    </script>
+</body>
+</html>

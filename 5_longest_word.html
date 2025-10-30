@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const sentence = "Viratkohli is best test captian in the Indai cricket team ";
+        let arr = sentence.split(" ");
+        // console.log(arr)
+        let longest_word = "a";
+        for(let i=0; i<arr.length; i++){
+            word = arr[i]
+            if(word.length > longest_word.length){
+                longest_word=word
+            }
+            // console.log(arr[4 -1].length);
+            
+        //     if(arr[i].length > arr[i-1].length ){
+        //         if(longest_word.length < arr[i].lenth){
+        //             longest_word = arr[i]
+        //         }
+                
+        //     }else{
+        //         if(longest_word.length < arr[i -1].length){
+        //             longest_word = arr[i-1]
+        //         }
+                
+        //     }
+        
+        }
+        console.log(longest_word);
+        
+    </script>
+</body>
+</html>
