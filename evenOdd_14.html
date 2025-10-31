@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <!-- 14. Write a program to separate even and odd numbers into two different arrays. -->
+
+    <script>
+        let numbers = [34,56,33,67,35,88,99,10,0,32,2,15,25,105,100];
+        let odd_nums = [];
+        let even_nums = [];
+        console.log("Array :", numbers);
+        
+        for(let i=0; i<numbers.length; i++){
+            if(numbers[i] % 2 == 0){
+                even_nums.push(numbers[i])
+            }else{
+                odd_nums.push(numbers[i])
+            }
+        }
+        console.log("Even numbers :", even_nums);
+        console.log("odd numbers", odd_nums);
+        
+    </script>
+</body>
+</html>

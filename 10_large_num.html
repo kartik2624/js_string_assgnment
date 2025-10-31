@@ -8,19 +8,20 @@
 </head>
 
 <body>
+
+    <!-- 10. Create a program to find the largest number in an array -->
+
     <script>
-        let arr = [34, 34, 56, 56, 76, 33, 67, 44, 67, 34, 56];
-        let newArr = [];
-        console.log("Before array:", arr);
-        
+        let arr = [23, 45, 6095, 775, 443, 443, 2343, 45];
+        let largest =  0;
         for (let i = 0; i < arr.length; i++) {
-            if (!newArr.includes(arr[i])) {
-                newArr.push(arr[i])
+            let number = arr[i];
+            if( number > largest){
+                largest = number;
             }
         }
-        console.log("After array:", newArr);
+        console.log(largest);
         
-
     </script>
 </body>
 

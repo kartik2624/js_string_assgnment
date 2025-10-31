@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <!-- 13. Create a program that counts how many times a specific element appears in an
+array. -->
+
+
+
+    <script>
+        let num = [2,6,2,2,35,45,35,33,66,88,77,33];
+        let element = prompt("Enter number to check repetation");
+        let count = 0
+        for(let i=0; i<num.length;i++){
+            if(num[i] == element){
+                count++;
+            }
+        }
+        console.log("Element", element, "appears in array", count, "times");
+        
+    </script>
+</body>
+</html>
